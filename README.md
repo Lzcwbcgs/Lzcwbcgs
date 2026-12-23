@@ -16,4 +16,6 @@
 </table>
 </div>
 
-An agent I'm currently working on [AxonCode](https://github.com/Lzcwbcgs/AxonCode)
+🚀 I'm currently building [**AxonCode**](https://github.com/Lzcwbcgs/AxonCode) — a single-binary Go AI coding agent powered by a built-in code graph, on-demand LSP, and local model routing. Feel free to take a look — ⭐ Stars, Issues, and PRs are always welcome!
+
+我正在持续打磨 [**AxonCode**](https://github.com/Lzcwbcgs/AxonCode) —— 一个自带代码图谱、按需 LSP 与本地模型路由的 Go 单文件 AI 编程助手。欢迎来看看，如果觉得有帮助，欢迎点个 ⭐ Star，也随时欢迎提 Issue 或 PR 一起交流！
